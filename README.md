@@ -1,4 +1,4 @@
-# My Portfolio
+# My Portfolio Website 
 
 My Portfolio [My_portfolio](https://simranpersonalportfolioo.netlify.app/) which features some of my github projects as well as my resume and technical skills.
 
